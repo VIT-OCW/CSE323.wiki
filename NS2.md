@@ -41,5 +41,38 @@ Link Layer
 All the links are created at data link layer. Network layer next is to data link layer. 
 
 
+####Where can you write Scripts?                                                                                                                  
+After login into terminal, follow step given below:
+
+1. vi filename.tcl
+           It will open page, there you can write tcl scripts. 
+
+2. save file
+         	Press esc-> colon (shift + semicolon) ->wq (save and quit)
+It save the file
+
+3. To run tcl script
+          ns filename.tcl
+
+####Basically NS 2 programming contains the following steps:
+
+1. Create the event scheduler
+
+2. Turn on tracing
+
+3. Creating network
+
+        a) Computing setup routing - rtproto
+        b) Creating transport connection-Agents
+        c) Creating traffic-Applications
+
+4. Monitoring 
+
+        a) Visualization using nam
+
+Note: every tcl script must write in small letters only except protocol agents i.e. TCP, FTP
+
+
+
 [NS2 tutorial](http://csis.bits-pilani.ac.in/faculty/murali/resources/tutorials/ns2.htm)
 
